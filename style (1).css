@@ -1,0 +1,254 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fff5f8;
+    color: #654653;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255,245,248,0.95);
+    backdrop-filter: blur(10px);
+    z-index: 100;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #d65b8c;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #f29bb9;
+}
+
+nav a {
+    text-decoration: none;
+    color: #654653;
+    margin-left: 20px;
+    font-size: 14px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #e66b9b;
+}
+
+section {
+    min-height: 80vh;
+    padding: 110px 10% 60px;
+}
+
+.home {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.welcome {
+    color: #df7ba0;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.home h1 {
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+.home h1 span,
+.heading span {
+    color: #df75a0;
+}
+
+.home h2 {
+    color: #a85c7a;
+    font-size: 23px;
+}
+
+.home-text p {
+    line-height: 1.8;
+    margin: 15px 0;
+}
+
+.profile img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 9px solid #f8c4d6;
+    box-shadow: 0 0 35px #edb1c9;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    50% { transform: translateY(-15px); }
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 23px;
+    background: #df75a0;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    margin: 10px 5px 0 0;
+    transition: .3s;
+    border: 2px solid #df75a0;
+}
+
+.btn:hover {
+    background: #c95785;
+    transform: translateY(-4px);
+}
+
+.outline {
+    background: transparent;
+    color: #d65b8c;
+}
+
+.heading {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 35px;
+}
+
+.about-box, .contact-box {
+    max-width: 750px;
+    margin: auto;
+    text-align: center;
+    padding: 35px;
+    background: white;
+    border-radius: 25px;
+    box-shadow: 0 5px 25px #f3c6d7;
+    line-height: 2;
+}
+
+.skills-container {
+    max-width: 650px;
+    margin: auto;
+}
+
+.skill {
+    background: white;
+    padding: 18px;
+    margin: 15px 0;
+    border-radius: 15px;
+    color: #c95785;
+    box-shadow: 0 3px 12px #f3c6d7;
+    display: flex;
+    justify-content: space-between;
+}
+
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.project-card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px #f3c6d7;
+    transition: .3s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+}
+
+.project-card h3 {
+    color: #d65b8c;
+    margin-bottom: 15px;
+}
+
+.socials {
+    margin-top: 25px;
+}
+
+.socials a {
+    color: #d65b8c;
+    text-decoration: none;
+    margin: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #f8d4e1;
+}
+
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    color: #ed8fb2;
+    font-size: 20px;
+    pointer-events: none;
+    animation: rise 7s linear forwards;
+    z-index: 0;
+}
+
+@keyframes rise {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 12px;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding-top: 160px;
+    }
+
+    .home h1 {
+        font-size: 35px;
+    }
+
+    .profile img {
+        width: 210px;
+        height: 210px;
+    }
+
+    section {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+}
